@@ -34,7 +34,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Install the YAML lint tools
-        uses: leynos/shared-actions/.github/actions/install-yaml-lint@56b5ee0bdce16f04c9dab3a401be5a5fdedacd11
+        uses: leynos/shared-actions/.github/actions/install-yaml-lint@20f4777cfc7619634408ce15b3761ec1f244d7ef
 
       - name: Run the lint gates
         run: make lint
