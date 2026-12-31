@@ -290,6 +290,9 @@ Keep docs close to code.
     any Python definition under `scripts` without a docstring, and on any
     `MISSED` row, since the percentage is rounded. Add a new Python directory
     to `INTERROGATE_TARGETS`.
+  - `make lint` also runs `yamllint --strict` over every tracked YAML file and
+    `actionlint` over the workflows. Install yamllint 1.38.0, actionlint 1.7.12
+    and shellcheck 0.11.0; CI uses the shared `install-yaml-lint` action.
   - Biome respects `.biomeignore` and VCS ignore files; large build trees like
     any `target/` directory are excluded.
 - **Type‑checking**: Run `bun check:types` to surface TypeScript issues
